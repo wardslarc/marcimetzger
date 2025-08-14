@@ -694,7 +694,7 @@ const HomePage = () => {
             <div className="flex flex-col md:flex-row gap-8">
               <div>
                 <h3 className="text-lg font-medium mb-2">Contact</h3>
-                <p className="text-gray-400">(555) 123-4567</p>
+                <p className="text-gray-400">(206) 919-6886</p>
                 <p className="text-gray-400">marci@example.com</p>
               </div>
               <div>
