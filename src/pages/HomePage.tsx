@@ -6,6 +6,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import FeaturedListings from "@/components/FeaturedListings";
 import ContactForm from "@/components/ContactForm";
+import LogoShowcase from "@/components/LogoShowcase";
 
 const HomePage = () => {
   const homeRef = useRef<HTMLDivElement>(null);
@@ -519,6 +520,8 @@ const HomePage = () => {
           </div>
         </div>
       </motion.section>
+
+      <LogoShowcase/>
 
       {/* About Us Section */}
       <motion.section 
